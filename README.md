@@ -30,8 +30,10 @@
 
 ```
 .
-├── websites.json   # ملف إعدادات يحتوي على قائمة المواقع (اختياري)
-├── main.py   # الكود الرئيسي
+├── websites.json       # ملف إعدادات يحتوي على قائمة المواقع (اختياري)
+├── main.py             # الكود الرئيسي
+├── tests/              # حزمة الاختبارات (pytest)
+│   └── test_website_pinger.py
 └── README.md
 ```
 
@@ -104,6 +106,17 @@
 2025-09-28 00:13:02 ✅ https://httpbin.org/status/200 - 200 (152.34ms)
 2025-09-28 00:13:02 ✅ https://jsonplaceholder.typicode.com/posts/1 - 200 (220.18ms)
 2025-09-28 00:13:03 ✅ https://api.github.com - 200 (95.77ms)
+```
+
+---
+
+## 🧪 الاختبارات
+
+المشروع مزوّد بحزمة اختبارات شاملة تغطي تحميل وحفظ الإعدادات، منطق الـ Ping (النجاح والأخطاء)، الخيوط المتعددة، آلة الحالة الدورية (start/stop)، ونقاط FastAPI عبر TestClient.
+
+```bash
+pip install -r requirements.txt
+python -m pytest tests/ -v
 ```
 
 ---

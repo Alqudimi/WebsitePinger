@@ -1,3 +1,5 @@
 fastapi
 uvicorn
 requests
+pytest
+pytest-asyncio
